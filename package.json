@@ -7,9 +7,9 @@
     "test": "vitest --silent --reporter verbose",
     "loud": "vitest --reporter verbose",
     "new": "bun new.ts",
-    "cr": "watchexec -w 2025 cargo run --release --bin $day",
-    "ct": "watchexec -w 2025 cargo test --bin $day",
-    "cc": "watchexec -w 2025 cargo test --bin $day -- --no-capture"
+    "cr": "watchexec -w 2026 --shell=none -- cargo run --release --bin $day",
+    "ct": "watchexec -w 2026 --shell=none -- cargo test --bin $day",
+    "cc": "watchexec -w 2026 --shell=none -- cargo test --bin $day -- --no-capture"
   },
   "keywords": [],
   "author": "",
